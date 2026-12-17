@@ -1,7 +1,23 @@
 {
   "ok": true,
-  "updated": "2026-12-17T01:45:39.125Z",
+  "updated": "2026-12-17T08:20:21.397Z",
   "posts": [
+    {
+      "urn": "urn:li:activity:7539221376314937344",
+      "title": "Don",
+      "date": "Thu, 17 Dec 2026 06:54:08 GMT",
+      "copy": "Don't get caught out this shutdown. Our site hours differ across Australia during the holiday season. Before you enter holiday mode, take note of Site Shutdown periods below 👇 https://bit.ly/4likeW1 Wishing everyone a safe and happy break.",
+      "mediaType": "image",
+      "author": "Ampcontrol",
+      "followers": "23,234",
+      "avatar": "https://media.licdn.com/dms/image/v2/C4D0BAQFnNjiNS_pEZw/company-logo_100_100/company-logo_100_100/0/1631337566305?e=2147483647&v=beta&t=k4Ne7StOvA1WbVXIMY9Lhk9lcOs8YxZAGtR_igBWwrg",
+      "age": "1h",
+      "reactions": 5,
+      "reactionTypes": [
+        "LIKE"
+      ],
+      "image": "https://media.licdn.com/dms/image/v2/D4E10AQHkgQzL3x1mFQ/image-shrink_800/B4EaKCx3xlIYAk-/0/1797490441842?e=2147483647&v=beta&t=CEFHVUySJAPEjhYvnHFgAnBhxowJkW0Me99kOdbM62c"
+    },
     {
       "urn": "urn:li:activity:7538753682528669697",
       "title": "#peopleofampcontrol | Ampcontrol",
@@ -12,7 +28,7 @@
       "followers": "23,234",
       "avatar": "https://media.licdn.com/dms/image/v2/C4D0BAQFnNjiNS_pEZw/company-logo_100_100/company-logo_100_100/0/1631337566305?e=2147483647&v=beta&t=k4Ne7StOvA1WbVXIMY9Lhk9lcOs8YxZAGtR_igBWwrg",
       "age": "1d",
-      "reactions": 44,
+      "reactions": 46,
       "reactionTypes": [
         "LIKE",
         "PRAISE"
@@ -42,7 +58,7 @@
       "author": "Ampcontrol",
       "followers": "23,234",
       "avatar": "https://media.licdn.com/dms/image/v2/C4D0BAQFnNjiNS_pEZw/company-logo_100_100/company-logo_100_100/0/1631337566305?e=2147483647&v=beta&t=k4Ne7StOvA1WbVXIMY9Lhk9lcOs8YxZAGtR_igBWwrg",
-      "age": "2d",
+      "age": "3d",
       "reactions": 9,
       "reactionTypes": [
         "LIKE",
@@ -277,43 +293,12 @@
       "author": "Ampcontrol",
       "followers": "23,234",
       "avatar": "https://media.licdn.com/dms/image/v2/C4D0BAQFnNjiNS_pEZw/company-logo_100_100/company-logo_100_100/0/1631337566305?e=2147483647&v=beta&t=k4Ne7StOvA1WbVXIMY9Lhk9lcOs8YxZAGtR_igBWwrg",
-      "age": "4w",
+      "age": "1mo",
       "reactions": 17,
       "reactionTypes": [
         "LIKE"
       ],
       "image": "https://media.licdn.com/dms/image/v2/D5610AQG8btGzKJb4CQ/image-shrink_800/B56aHncoVmGgAk-/0/1794884404912?e=2147483647&v=beta&t=WiCXMqHzqPunh9Ata24e5eMsvoTHztR8CzEakPAVHj8"
-    },
-    {
-      "urn": "urn:li:activity:7526785729478176768",
-      "title": "24/7 nationwide support when you need it.\n\nOur national service fleet… | Ampcontrol",
-      "date": "Thu, 12 Nov 2026 23:19:19 GMT",
-      "copy": "24/7 nationwide support when you need it. Our national service fleet mobilises wherever you need us, including regional and remote locations. From planned maintenance to reactive service, we help keep your site operating. Learn more 👉 https://bit.ly/4erixkZ",
-      "mediaType": "video",
-      "author": "Ampcontrol",
-      "followers": "23,234",
-      "avatar": "https://media.licdn.com/dms/image/v2/C4D0BAQFnNjiNS_pEZw/company-logo_100_100/company-logo_100_100/0/1631337566305?e=2147483647&v=beta&t=k4Ne7StOvA1WbVXIMY9Lhk9lcOs8YxZAGtR_igBWwrg",
-      "age": "1mo",
-      "reactions": 20,
-      "reactionTypes": [
-        "LIKE",
-        "PRAISE"
-      ],
-      "poster": "https://media.licdn.com/dms/image/v2/D4E10AQEPgY3Hp5_Ynw/videocover-high/B4EaHSDrspHEAs-/0/1794525547130?e=2147483647&v=beta&t=d5xCrNNLTCUO0bqch7yPWxfHqpUqnyRhjAboEiWIyHU",
-      "video": [
-        {
-          "src": "https://dms.licdn.com/playlist/vid/v2/D4E10AQEPgY3Hp5_Ynw/mp4-720p-30fp-crf28/B4EaHSDrspHEBo-/0/1794525549140?e=2147483647&v=beta&t=28Y3pjW_y6TaKm_CBmi8hdTmjL0s7qDplmzNQRLCchI",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://dms.licdn.com/playlist/vid/v2/D4E10AQEPgY3Hp5_Ynw/mp4-640p-30fp-crf28/B4EaHSDrspHEBk-/0/1794525549140?e=2147483647&v=beta&t=lScjHBK2eiPLJZy-gRlfdWiQW6A5kDUg8yLqdCQDaYg",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://dms.licdn.com/playlist/vid/v2/D4E10AQEPgY3Hp5_Ynw/mp4-360p-30fp-crf28/B4EaHSDrspHEBg-/0/1794525549139?e=2147483647&v=beta&t=D95mdj8xHuRUlvoq5FhPTXaXMpp1oVGykBSj1WqR3eU",
-          "type": "video/mp4"
-        }
-      ]
     }
   ]
 }
